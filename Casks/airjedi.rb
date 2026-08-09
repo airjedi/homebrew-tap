@@ -7,7 +7,7 @@ cask "airjedi" do
   desc "Real-time aircraft map tracker with ADS-B and Mode-S decoding"
   homepage "https://github.com/airjedi/airjedi-app"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "AirJedi.app"
 
