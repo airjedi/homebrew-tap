@@ -1,6 +1,6 @@
 cask "airjedi" do
-  version "0.1.2"
-  sha256 "2b7ddcd10429f6c3bc8e273206a0a7e06a147ffdcb2e7f697e000bca37aae24a"
+  version "0.1.3"
+  sha256 "0942c1c81821102ef6d21817427faabbff052588df2e6896433f4876676f9712"
 
   url "https://github.com/airjedi/airjedi-app/releases/download/v#{version}/AirJedi-#{version}-macos-universal.zip"
   name "AirJedi"
